@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Find Your Properties</title>
+  <link rel="stylesheet" href="home.css">
+  <meta name="description" content="Find your dream home, apartment, office or land with advanced search and verified listings.">
+</head>
+<body>
+  <header id="k">
+    <h1 class="logo">🏠 FindYourProperties</h1>
+</header>
+
+
+  <!-- HEADER / NAV -->
+  <header>
+    <h1>🏠 Find Your Properties</h1>
+    <nav>
+      <a href="#search">Search</a> |
+      <a href="#featured">Featured</a> |
+      <a href="#categories">Categories</a> |
+      <a href="text">Upload</a> |
+      <a href="Resister">FAQ</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- HERO -->
+  <section aria-labelledby="hero-title">
+    <h2 id="hero-title"><b>Find your Dream Home with verified listings</h2>
+    <p>Browse apartments, villas, and commercial spaces across top localities. No hidden charges. Transparent details.</p>
+  </section>
+
+  <hr>
+
+  <!-- SEARCH -->
+  <section id="search" aria-labelledby="search-title">
+    <h2 id="search-title">Search Properties</h2>
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Basic Filters</legend>
+
+        <label>
+          Location
+          <input type="text" name="location" placeholder="e.g., Lucknow, Delhi, Mumbai" required>
+        </label>
+
+        <label>
+          Property Type
+          <select name="type" required>
+            <option value="">Select type</option>
+            <option value="apartment">Apartment</option>
+            <option value="house">Independent House</option>
+            <option value="villa">Villa</option>
+            <option value="office">Office Space</option>
+            <option value="shop">Shop/Showroom</option>
+            <option value="land">Plot/Land</option>
+          </select>
+        </label>
+
+        <label>
+          Min Price (₹)
+          <input type="number" name="min_price" min="0" step="50000" placeholder="e.g., 1000000">
+        </label>
+
+        <label>
+          Max Price (₹)
+          <input type="number" name="max_price" min="0" step="50000" placeholder="e.g., 5000000">
+        </label>
+
+        <label>
+          Bedrooms
+          <select name="beds">
+            <option value="">Any</option>
+            <option value="1">1 BHK</option>
+            <option value="2">2 BHK</option>
+            <option value="3">3 BHK</option>
+            <option value="4">4+ BHK</option>
+          </select>
+        </label>
+
+        <label>
+          Furnishing
+          <select name="furnishing">
+            <option value="">Any</option>
+            <option value="unfurnished">Unfurnished</option>
+            <option value="semi">Semi-furnished</option>
+            <option value="fully">Fully-furnished</option>
+          </select>
+        </label>
+
+        <button type="submit">Find Properties</button>
+        <button type="reset">Clear</button>
+      </fieldset>
+
+      <details>
+        <summary>More Filters</summary>
+        <label>
+          Property Status
+          <select name="status">
+            <option value="">Any</option>
+            <option value="new">New Launch</option>
+            <option value="ready">Ready to Move</option>
+            <option value="under">Under Construction</option>
+          </select>
+        </label>
+
+        <label>
+          Area (sqft) Min
+          <input type="number" name="area_min" min="0" step="50" placeholder="e.g., 500">
+        </label>
+
+        <label>
+          Area (sqft) Max
+          <input type="number" name="area_max" min="0" step="50" placeholder="e.g., 2000">
+        </label>
+
+        <label>
+          Parking
+          <select name="parking">
+            <option value="">Any</option>
+            <option value="yes">Available</option>
+            <option value="no">Not Available</option>
+          </select>
+        </label>
+      </details>
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- FEATURED LISTINGS -->
+  <section id="featured" aria-labelledby="featured-title">
+    <h2 id="featured-title">Featured Listings</h2>
+
+    <article>
+      <h3>2 BHK Cozy Apartment – Gomti Nagar, Lucknow</h3>
+      <img src="https://picsum.photos/seed/apt1/800/420" alt="Cozy apartment living room">
+      <p><strong>Price:</strong> ₹42,00,000</p>
+      <p><strong>Area:</strong> 1,050 sqft • <strong>Floor:</strong> 7/12 • <strong>Status:</strong> Ready to Move</p>
+      <p><strong>Amenities:</strong> Lift, Power Backup, 24x7 Security, Clubhouse</p>
+      <a href="#contact">Enquire Now</a>
+    </article>
+
+    <article>
+      <h3>Premium Villa – Noida Sector 150</h3>
+      <img src="https://picsum.photos/seed/villa1/800/420" alt="Modern villa exterior">
+      <p><strong>Price:</strong> ₹1,85,00,000</p>
+      <p><strong>Area:</strong> 2,600 sqft • <strong>Plot:</strong> 1,800 sqft • <strong>Status:</strong> New Launch</p>
+      <p><strong>Amenities:</strong> Private Garden, 2 Car Parking, Gated Community</p>
+      <a href="#contact">Enquire Now</a>
+    </article>
+
+    <article>
+      <h3>Furnished Office Space – Connaught Place, Delhi</h3>
+      <img src="https://picsum.photos/seed/office1/800/420" alt="Furnished office interior">
+      <p><strong>Rent:</strong> ₹1,75,000 / month</p>
+      <p><strong>Area:</strong> 1,900 sqft • <strong>Cabins:</strong> 3 • <strong>Desks:</strong> 24</p>
+      <p><strong>Facilities:</strong> Reception, Pantry, Meeting Room</p>
+      <a href="#contact">Enquire Now</a>
+    </article>
+  </section>
+
+  <hr>
+
+  <!-- CATEGORIES -->
+  <section id="categories" aria-labelledby="categories-title">
+    <h2 id="categories-title">Browse by Category</h2>
+    <ul>
+      <li><a href="#search">Apartments</a></li>
+      <li><a href="#search">Independent Houses</a></li>
+      <li><a href="#search">Villas</a></li>
+      <li><a href="#search">Office Spaces</a></li>
+      <li><a href="#search">Shops/Showrooms</a></li>
+      <li><a href="#search">Plots & Land</a></li>
+      <li><a href="#search">PG/Co-living</a></li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- WHY CHOOSE US -->
+  <section aria-labelledby="why-title">
+    <h2 id="why-title">Why Choose Us</h2>
+    <ul>
+      <li>Verified listings with complete details</li>
+      <li>No hidden charges or false promises</li>
+      <li>Local experts to help you close faster</li>
+      <li>Secure enquiry & quick callbacks</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" aria-labelledby="testimonials-title">
+    <h2 id="testimonials-title">What Clients Say</h2>
+
+    <figure>
+      <blockquote>
+        “Got my first home in just 10 days. The process was simple and transparent.”
+      </blockquote>
+      <figcaption>— Ayesha, Lucknow</figcaption>
+    </figure>
+
+    <figure>
+      <blockquote>
+        “Excellent support and verified options. Highly recommended for office rentals.”
+      </blockquote>
+      <figcaption>— Rohan, Delhi</figcaption>
+    </figure>
+  </section>
+
+  <hr>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently Asked Questions</h2>
+
+    <details>
+      <summary>How do I schedule a site visit?</summary>
+      <p>Fill the enquiry form with your contact details and preferred time. Our agent will confirm your visit.</p>
+    </details>
+
+    <details>
+      <summary>Are prices negotiable?</summary>
+      <p>Yes, many sellers allow negotiation. We help you with fair pricing and offers.</p>
+    </details>
+
+    <details>
+      <summary>Do you verify documents?</summary>
+      <p>We provide guidance on document checks and can connect you with legal experts.</p>
+    </details>
+  </section>
+
+  <hr>
+
+  <!-- CONTACT / ENQUIRY -->
+  <section id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Enquiry / Contact Us</h2>
+    <form action="#" method="post">
+      <label>
+        Full Name
+        <input type="text" name="name" placeholder="Your name" required>
+      </label>
+
+      <label>
+        Phone
+        <input type="tel" name="phone" placeholder="+91XXXXXXXXXX" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" placeholder="you@example.com" required>
+      </label>
+
+      <label>
+        Requirement
+        <select name="need" required>
+          <option value="">Select</option>
+          <option value="buy">Buy</option>
+          <option value="rent">Rent</option>
+          <option value="sell">Sell</option>
+          <option value="commercial">Commercial Lease</option>
+        </select>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="5" placeholder="Tell us your budget, location, size..."></textarea>
+      </label>
+
+      <button type="submit">Send Enquiry</button>
+      <p><small>By submitting, you agree to be contacted by our team.</small></p>
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; <span id="year">2025</span> Find Your Properties • All rights reserved.</p>
+    <p>
+      <a href="#search">Search</a> •
+      <a href="#faq">FAQ</a> •
+      <a href="#contact">Contact</a>
+    </p>
+    <address>
+      Lucknow, Uttar Pradesh, India
+    </address>
+  </footer>
+
+</body>
+</html>
